@@ -1,0 +1,8 @@
+{
+  "name": "Alexi AI: Gothic Influencer Experience",
+  "description": "An immersive AI companion app featuring Alexi, a seductive gothic influencer. Chat, analyze images, and hear her voice through advanced Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
